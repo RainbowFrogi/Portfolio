@@ -69,7 +69,7 @@ export const projects: Project[] = [
     id: "featured-game-5",
     title: "Garden Game - 2026",
     description:
-      "As Code Lead / Producer on this multiplayer farming game, I built the grid and tools players use to till, plant, and water crops. I also added dragon attacks that scorch crops and knock players down, and gave the team one place to tune scoring and round timers.",
+      "As Code Lead / Producer, I learned to turn the team's creative goals into clear priorities for programmers and artists. I coordinated code reviews and integration, and learned to explain technical trade-offs so we could decide together what to keep, simplify, or cut.",
     media: "/projects/garden-game.mp4",
     mediaType: "video",
     category: "featured-game",

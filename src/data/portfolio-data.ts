@@ -66,6 +66,16 @@ export const introData: IntroData = {
 
 export const projects: Project[] = [
   {
+    id: "featured-game-5",
+    title: "Garden Game - 2026",
+    description:
+      "As Code Lead / Producer on this multiplayer farming game, I built the grid and tools players use to till, plant, and water crops. I also added dragon attacks that scorch crops and knock players down, and gave the team one place to tune scoring and round timers.",
+    media: "/projects/garden-game.mp4",
+    mediaType: "video",
+    category: "featured-game",
+    techStack: ["Unity", "C#"],
+  },
+  {
     id: "featured-game-4",
     title: "Infinite Constellation Tower - 2026",
     description:

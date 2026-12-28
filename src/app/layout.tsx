@@ -10,8 +10,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Anton Iljina — Game Developer",
-  description: "Portfolio of a game development student from Helsinki, Finland.",
+  title: "Anton Iljina — Software & Game Developer",
+  description: "Anton Iljina’s software and game projects, from Python web apps to local multiplayer in Unity.",
 };
 
 export default function RootLayout({

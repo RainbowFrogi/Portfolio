@@ -2,10 +2,10 @@ import { introData, socialLinks } from "@/data/portfolio-data";
 
 export default function Header() {
   return (
-    <header className="flex items-center justify-between px-6 py-6 max-w-4xl mx-auto">
+    <header className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between px-6 py-6 max-w-4xl mx-auto">
       <div>
         <span className="text-foreground font-medium">{introData.name}</span>
-        <span className="text-muted ml-2 text-sm">{introData.title}</span>
+        <span className="text-muted block sm:inline sm:ml-2 text-sm">{introData.title}</span>
       </div>
       <div className="flex items-center gap-4">
         {introData.resumeUrl && (

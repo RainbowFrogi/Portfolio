@@ -18,6 +18,9 @@ export interface Project {
   id: string;
   title: string;
   description: string;
+  contribution?: string;
+  architecture?: [string, string][];
+  mediaAlt?: string;
   media: string;
   mediaType: "video" | "gif" | "image";
   category: "featured-game" | "game-jam" | "miscellaneous";
@@ -59,12 +62,32 @@ export const socialLinks: SocialLink[] = [
 
 export const introData: IntroData = {
   name: "Anton Iljina",
-  title: "Game Developer",
-  bio: "I'm a game development student from Helsinki, Finland. Currently studying Bachelor of Engineering at Metropolia UAS, majoring in Video Game Development. I like to challenge myself to learn new things.",
+  title: "Software & Game Developer",
+  bio: "I'm a software and game developer studying IT engineering at Metropolia in Helsinki. I led programming on a paid PlayStation couch co-op game and built web features with Python, SQL and JavaScript.",
   resumeUrl: "/CV_Anton_Iljina.pdf",
 };
 
 export const projects: Project[] = [
+  {
+    id: "guess-the-date",
+    title: "Guess The Date",
+    description:
+      "Our four-person team at Metropolia built a browser game around historical photos. Players pick a country on a Leaflet map and use a slider to guess the year.",
+    contribution:
+      "I added the story behind each photo to the results. I updated the SQL setup script and query, extended the Python API to return the description, and wrote the JavaScript that reveals it beside the map after a guess. I also revised the scoring feedback to show how many years early or late the player was.",
+    architecture: [
+      ["JavaScript · Leaflet", "Send the photo ID, selected country and year."],
+      ["Python · Flask", "Handle the guess and calculate the score."],
+      ["MySQL", "Look up the correct country and year by photo ID."],
+    ],
+    media: "/projects/guess-the-date.webp",
+    mediaAlt: "Guess The Date with the United States selected on the map and the year slider set to 2016",
+    mediaType: "image",
+    category: "featured-game",
+    techStack: ["Python", "Flask", "SQL", "JavaScript", "Leaflet"],
+    duration: "2 months",
+    githubUrl: "https://github.com/RainbowFrogi/Date_Guesser",
+  },
   {
     id: "featured-game-5",
     title: "Garden Game - 2026",
@@ -100,18 +123,6 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/skillzz123jj/Chessbot",
   },
   {
-    id: "featured-game-2",
-    title: "Guess The Date - 2025",
-    description:
-      "A web-based geography game where players guess the date and locations of historical events. Built with a Python backend and a JavaScript frontend, utilizing Leaflet for interactive maps.",
-    media: "/projects/guessthedate.gif",
-    mediaType: "gif",
-    category: "featured-game",
-    techStack: ["JavaScript", "Python Backend", "SQL", "Leaflet"],
-    duration: "2 months",
-    githubUrl: "https://github.com/RainbowFrogi/Date_Guesser",
-  },
-  {
     id: "featured-game-3",
     title: "Tap Matchers - 2022",
     description:
@@ -121,7 +132,7 @@ export const projects: Project[] = [
     category: "featured-game",
     techStack: ["C#", "Unity", "Algorithms"],
     duration: "1 week",
-    githubUrl: "https://github.com/skillzz123jj/Chessbot",
+    githubUrl: "https://github.com/RainbowFrogi/TapMatchersGame",
   },
   {
     id: "game-jam-1",
@@ -193,6 +204,14 @@ export const skills: string[] = [
 ];
 
 export const experience: TimelineEntry[] = [
+  {
+    id: "playstation",
+    date: "Summer 2026",
+    title: "Development Lead · PlayStation couch co-op game",
+    organization: "Metropolia UAS · Paid project",
+    description:
+      "As team lead and lead programmer, I built the local multiplayer input and game state systems in Unity and C#. In our first prototype, changing one script often meant editing several others. I separated input handling from game state so teammates could build features in parallel. We agreed on who owned each system, and I introduced AI agents to help check how new features worked together.",
+  },
   {
     id: "exp-1",
     date: "2023 — Present",

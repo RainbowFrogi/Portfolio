@@ -60,7 +60,7 @@ export default function Projects() {
         <div className="grid grid-cols-1 gap-10">
           {activeProjects.map((project) => (
             <div key={project.id} className="space-y-3">
-              <div className="w-full max-w-full aspect-video rounded-lg overflow-hidden bg-surface">
+              <div className="w-full max-w-full rounded-lg overflow-hidden bg-surface">
                 {project.mediaType === "video" ? (
                   <video
                     src={project.media}
@@ -68,14 +68,14 @@ export default function Projects() {
                     loop
                     muted
                     playsInline
-                    className="w-full h-full object-cover"
+                    className="w-full aspect-video object-cover"
                   />
                 ) : (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img
                     src={project.media}
-                    alt={project.title}
-                    className="w-full h-full object-cover"
+                    alt={project.mediaAlt ?? project.title}
+                    className={project.mediaAlt ? "w-full h-auto" : "w-full aspect-video object-cover"}
                   />
                 )}
               </div>
@@ -87,6 +87,32 @@ export default function Projects() {
                 <p className="text-muted text-sm mt-1 leading-relaxed">
                   {project.description}
                 </p>
+                {project.contribution && (
+                  <p className="text-sm text-foreground/80 mt-3 leading-relaxed">
+                    <strong className="font-medium text-foreground">My contribution. </strong>
+                    {project.contribution}
+                  </p>
+                )}
+                {project.architecture && (
+                  <figure className="mt-5 rounded-lg bg-surface p-4 sm:p-5">
+                    <figcaption className="text-sm font-medium mb-4">
+                      How a guess is scored
+                    </figcaption>
+                    <ol className="flex flex-col sm:flex-row gap-2 sm:gap-4">
+                      {project.architecture.map(([layer, action], index) => (
+                        <li key={layer} className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 flex-1">
+                          {index > 0 && (
+                            <span aria-hidden="true" className="self-center text-primary text-xl rotate-90 sm:rotate-0">↔</span>
+                          )}
+                          <div className="flex-1 rounded-md bg-surface-light p-3 sm:self-stretch">
+                            <h4 className="text-sm font-medium">{layer}</h4>
+                            <p className="mt-1 text-sm text-foreground/75">{action}</p>
+                          </div>
+                        </li>
+                      ))}
+                    </ol>
+                  </figure>
+                )}
                 <div className="flex flex-wrap gap-2 mt-3">
                   {project.techStack.map((tech) => (
                     <span

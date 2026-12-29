@@ -63,11 +63,22 @@ export const socialLinks: SocialLink[] = [
 export const introData: IntroData = {
   name: "Anton Iljina",
   title: "Software & Game Developer",
-  bio: "I'm a software and game developer studying IT engineering at Metropolia in Helsinki. I led programming on a paid PlayStation couch co-op game and built web features with Python, SQL and JavaScript.",
+  bio: "I'm a software and game developer studying IT engineering at Metropolia in Helsinki. I build games in Unity and C# and web applications with Python, SQL and JavaScript.",
   resumeUrl: "/CV_Anton_Iljina.pdf",
 };
 
 export const projects: Project[] = [
+  {
+    id: "featured-game-5",
+    title: "OVERGROWN - 2026",
+    description:
+      "As Code Lead / Producer, I learned to turn the team's creative goals into clear priorities for programmers and artists. I coordinated code reviews and integration, and learned to explain technical trade-offs so we could decide together what to keep, simplify, or cut.",
+    media: "/projects/garden-game.mp4",
+    liveUrl: "https://rainbowfrogfin.itch.io/garden-game",
+    mediaType: "video",
+    category: "featured-game",
+    techStack: ["Unity", "C#"],
+  },
   {
     id: "guess-the-date",
     title: "Guess The Date",
@@ -87,16 +98,6 @@ export const projects: Project[] = [
     techStack: ["Python", "Flask", "SQL", "JavaScript", "Leaflet"],
     duration: "2 months",
     githubUrl: "https://github.com/RainbowFrogi/Date_Guesser",
-  },
-  {
-    id: "featured-game-5",
-    title: "Garden Game - 2026",
-    description:
-      "As Code Lead / Producer, I learned to turn the team's creative goals into clear priorities for programmers and artists. I coordinated code reviews and integration, and learned to explain technical trade-offs so we could decide together what to keep, simplify, or cut.",
-    media: "/projects/garden-game.mp4",
-    mediaType: "video",
-    category: "featured-game",
-    techStack: ["Unity", "C#"],
   },
   {
     id: "featured-game-4",
@@ -210,16 +211,16 @@ export const experience: TimelineEntry[] = [
     title: "Development Lead · PlayStation couch co-op game",
     organization: "Metropolia UAS · Paid project",
     description:
-      "As team lead and lead programmer, I built the local multiplayer input and game state systems in Unity and C#. In our first prototype, changing one script often meant editing several others. I separated input handling from game state so teammates could build features in parallel. We agreed on who owned each system, and I introduced AI agents to help check how new features worked together.",
+      "As team lead and lead programmer, I built the local multiplayer input and game state systems in Unity and C#. I separated those systems so teammates could develop features in parallel, clarified who owned each system and introduced AI agents to help check integrations.",
   },
   {
     id: "exp-1",
     date: "2023 — Present",
-    title: "Volunteering in Finnish Games Industry",
-    organization: "IGDA Finland",
+    title: "Demo Corner Lead (Volunteer)",
+    organization: "IGDA Finland · Helsinki chapter",
     location: "Helsinki, Finland",
     description:
-      "Active volunteer in the Finnish games industry community, attending events and building professional connections.",
+      "I lead Demo Corner at IGDA Helsinki’s monthly meetups, where developers show their games to hundreds of players. I review applications with the organising team, help select the demos, and coordinate setup and event logistics with exhibitors.",
   },  
   {
     id: "exp-2",
@@ -228,7 +229,7 @@ export const experience: TimelineEntry[] = [
     organization: "Finnish Defence Forces - Naval Academy",
     location: "Finland",
     description:
-      "Served during military service as a research assistant working with simulation tools, Python, and Lua.",
+      "During my military service, I worked on Monte Carlo simulation tools with a Python front end and a Lua API.",
   },
   {
     id: "exp-3",

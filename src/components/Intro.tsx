@@ -9,9 +9,6 @@ export default function Intro() {
       <p className="text-muted leading-relaxed max-w-2xl">
         {introData.bio}
       </p>
-      <a href="#playstation" className="inline-block mt-4 text-sm text-primary hover:underline">
-        My role on the PlayStation project ↓
-      </a>
     </section>
   );
 }
